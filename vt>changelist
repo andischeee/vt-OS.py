@@ -1,3 +1,23 @@
+Whats new in v2.1? 5/12/2026
+
+> vt> Find - web based on DuckDuckGo (Primal design)
+Built in >terminal
+More functions in >network
+>text editor >file search moved to >file manager
+Full >file manager rework
+Fully ported >tetris
+>snake final (i think) rework
+>games are centred now
+>power - removed shutdown/reboot linux, added reboot vtos
+More >settings
+Fixed terminal size limit
+Improved vt> security
+Other bug fixes and improvements
+
+Warning - this version weights +150 kb more than older one!
+
+---
+
 Whats new in v2.0 "magenta"? 28/11/2026
 
 Categories in apps and >settings
